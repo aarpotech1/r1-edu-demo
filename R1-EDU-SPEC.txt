@@ -178,3 +178,20 @@ design)
   cut-offs at both ends of each run —
   a damaged leg seals its own power off
   and he stands on the rest.
+
+ADDENDUM — WIRING, FIXED (2026-12-22)
+  Full sheet: R1-EDU-WIRING.txt.
+  Three packs never hard-parallel:
+  all sources meet only at one
+  distribution board in the pelvis,
+  each through ideal-diode OR-ing,
+  its own fuse, and a brain-thrown
+  cut-off. Two rails — motors on one,
+  brain and senses on a regulated
+  second that never flickers. Leg
+  runs are sealed chainflex-class
+  with service loops at hip and knee;
+  signal rides in its own shielded
+  loom, opposite the power. One
+  common ground. Every run labeled
+  at both ends.

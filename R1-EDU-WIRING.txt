@@ -1,0 +1,100 @@
+THE R1 EDU BUILD — WIRING, FIXED
+AARPOTECH. The corrected wiring plan,
+written after the leg packs went in.
+Three packs and a drone changed the
+electrical — this sheet makes it right.
+
+THE PROBLEM IT FIXES
+  As first drawn, three packs (factory
+  + two leg packs) all fed one bus.
+  Lithium packs must NEVER be hard-
+  paralleled raw: the strongest pack
+  dumps into the weakest, currents run
+  where no fuse expects them, and a
+  shorted cell takes its neighbors
+  with it. The drone dock and the
+  diagnostic taps were also hanging
+  off runs sized for the factory
+  layout alone.
+
+THE FIX — ONE DISTRIBUTION BOARD
+  A single power distribution board
+  (PDB) in the pelvis is the only
+  meeting point. Every source enters
+  it alone; every load leaves it
+  alone. Nothing pack-to-pack, ever.
+  - Each pack enters through its own
+    IDEAL-DIODE OR-ing stage: current
+    flows out of a pack, never into
+    it from another pack.
+  - Each pack fused at its own
+    terminal, sized to its own run.
+  - Each pack has a cut-off the brain
+    can throw: a pack that reads hot,
+    shorted, or crooked is isolated
+    by the diagnostic in one move —
+    he runs on the rest.
+  - The leg packs are a matched pair
+    on matched channels: same fuse,
+    same gauge, same length of run —
+    balance in the wiring as in the
+    stance.
+
+THE TWO RAILS (house doctrine)
+  Rail 1 — MOTORS: PDB to the joint
+  drivers. Noisy, hungry, allowed to
+  sag under load.
+  Rail 2 — BRAIN + SENSES: a regulated
+  feed off the PDB, separately fused,
+  separately filtered. A stalled knee
+  browns out Rail 1 and Rail 2 never
+  flickers — the mind does not blink
+  when the muscle strains.
+  The drone dock draws from Rail 1
+  through its own fused tap, and its
+  charge is the first load the brain
+  sheds when the packs run low.
+
+THE LEG RUNS (the moving part)
+  Power climbs each leg inside a
+  sealed flexible run: chainflex-class
+  cable rated for continuous flex,
+  with a service loop at the hip and
+  the knee — the loop, not the cable,
+  takes the bend.
+  Bulkhead connectors at the pelvis
+  and the pack: a leg can be unplugged
+  whole and swapped on a bench.
+  No connector carries both power and
+  signal. Ever.
+
+SIGNAL RIDES SEPARATE
+  The diagnostic harness (joint
+  sensors, pack telemetry, the peak
+  meter's sense leads) runs in its own
+  loom, on the opposite side of each
+  limb from the power run, shielded —
+  motor noise never gets to whisper
+  into the measurements.
+  Sense leads land on the PDB's meter
+  points, so the peak meter reads the
+  bus itself, not a rumor of it.
+
+LABELS AND COLORS (so a stranger
+technician can follow it)
+  Red = Rail 1 power. Blue = Rail 2
+  regulated. Yellow = pack telemetry.
+  Black = ground, one common ground
+  point at the PDB — no ground loops
+  wandering the frame.
+  Every run labeled at both ends with
+  its name. The wiring diagram and the
+  machine agree, or the machine does
+  not ship.
+
+THE LAW ON WIRING
+  A fault in one run stays in that
+  run: fused, cut off, named by the
+  diagnostic. No silent shorts, no
+  mystery drains, no pack feeding a
+  fire next door.
