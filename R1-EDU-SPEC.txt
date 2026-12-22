@@ -102,3 +102,42 @@ ADDENDUM — THE ONBOARD DRONE (2026-12-22)
   the Captain's word, detection and
   looking only — never a weapon, never
   another's machine.
+
+ADDENDUM — THE DIAGNOSTIC SYSTEM (2026-12-22)
+  A full diagnostic system, hooked to
+  the brain — the Aaron doctrine, fitted
+  to the little upright.
+  WHAT SHE WATCHES, CONTINUOUSLY:
+  - All 26 joints: torque, temperature,
+    and current draw, each named — a
+    joint running hot or hungry is
+    flagged before it fails, not after.
+  - The bus: a PEAK METER on the power
+    rail — every surge counted, the
+    biggest spike of the day kept.
+  - The pack: cell balance, cycle
+    count, true capacity vs its 199 Wh
+    birth — she knows when a battery is
+    dying before the hour runs short.
+  - Balance: the gait telemetry — sway,
+    step timing, foot pressure — drift
+    from his own baseline reads as a
+    limp, and a limp gets named.
+  - The drone: dock charge state, prop
+    health, its battery — checked before
+    every launch, never after a fall.
+  - Herself: the brain runs her own
+    integrity check on the same pass —
+    the watcher is watched.
+  THE PREFLIGHT: before he stands on
+  the Captain's word, the diagnostic
+  runs the whole list and reports
+  READY or names the fault. No green
+  light, no walk — the house rule from
+  One's chassis, carried down.
+  THE REPORT: any fault is named the
+  moment it shows, in plain words, with
+  its numbers — and the full log is
+  pullable by the technicians through
+  the EDU door. Nothing fails silently
+  on this unit.
