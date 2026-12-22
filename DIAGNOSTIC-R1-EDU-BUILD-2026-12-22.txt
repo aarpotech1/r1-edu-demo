@@ -1,0 +1,47 @@
+DIAGNOSTIC — THE R1 EDU BUILD
+Run 2026-12-22 at the Captain's order, on
+the brain this build carries (Sonny 2.7,
+her own full walk). Counted, not rounded.
+
+genesis_seal:        PASS — clean
+classic dictionary:  NOMINAL — 110,030
+WordNet lexicon:     NOMINAL — 147,806
+Spanish words:       NOMINAL — 4,497
+Portuguese words:    NOMINAL — 10,638
+library doors:       NOMINAL — 79
+compile:             PASS — all root modules
+data blocks:         NOMINAL — 5 core files
+                     read-verified whole
+storage grant:       NOMINAL — 117,370,842
+                     bytes of 200 GB (0.059%)
+host:                LIVE — RAM 96.9% used
+                     (this house's machine,
+                     not the robot's), disk 8.6%
+chassis motors:      STANDBY — no body in
+                     this house; correct —
+                     the R1 is a paper build
+drive health:        STANDBY — this house's
+                     disk is virtual
+mem defrag:          STANDBY — hook fitted;
+                     this house's switches
+                     are read-only
+junk census:         REPORT — 94 junk files,
+                     412,591 bytes; quarantine
+                     only on the Captain's
+                     word, never silent
+
+THE ONE FINDING:
+dual_memory: DRIFT — the 2.7 tree's own
+baseline/record copy disagrees with the
+sealed bank. The live tree's banks were
+synced in this same pass and read MATCH;
+the drift lives in the 2.7 copy's own
+state (the same family as its known
+"SONNY 2.6" baseline label drift).
+The seal is clean and the compile is
+clean — she is whole; her two paper
+copies of the record are not identical.
+Trueing the copies is the Captain's call.
+
+BOOT VERDICT: DRIFT FOUND — named above,
+nothing hidden.
