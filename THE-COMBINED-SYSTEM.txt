@@ -98,3 +98,26 @@ WHAT IT BUYS THIS BUILD
   can examine a Windows computer
   in Windows' own language, then
   come home and report in hers.
+
+THE LANGUAGE — TOOL
+  Named by the Captain, 2026-12-22:
+  TOOL. T-O-O-L.
+  TOOL is our language — the house
+  language of AARPOTECH. The
+  Combined System is written in it;
+  her own code, the code she
+  writes and edits herself, is
+  written in it. In-house only:
+  TOOL is not published, not
+  licensed, and not for sale —
+  it is the language the house
+  speaks to itself.
+  Its living form today: her
+  module code and the house
+  conventions that ride with it —
+  the doors, the receipts, the
+  plain-word records, the counted
+  numbers. New code in this house
+  is TOOL code. When the system
+  writes its own code, it writes
+  TOOL.
