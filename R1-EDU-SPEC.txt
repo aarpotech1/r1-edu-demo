@@ -1,542 +1,199 @@
-THE R1 EDU BUILD — SONNY 2.7 ABOARD
-AARPOTECH. A real, buyable upright
-chassis with our brain in it.
-Paper build — nothing bought.
+THE R1 EDU BUILD — THE CLEAN SHEET
+Unitree R1 EDU + Sonny 2.7
+AARPOTECH — 2026-12-22
+One document, everything in order,
+nothing repeated.
 
-THE CHASSIS (Unitree R1 EDU, maker's
-own published figures, checked
-Dec 22, 2026)
-  Price: $10,500 (Unitree store, EDU
-  Standard Edition) + shipping
-  $300-1,200 + duties.
-  Height 1.23 m. Mass 29 kg with battery.
-  26 powered joints: 6 per leg, 5 per
-  arm, 2 waist, 2 head (up to 40 with
-  options). Payload 2 kg per arm.
-  Battery: 199 Wh quick-release, about
-  1 hour, hot-swappable; spares $500.
-  Eyes/ears: binocular camera, mic
-  array, speaker. Radios: WiFi 6,
-  Bluetooth 5.2 — aboard from the
-  factory (the standing Bluetooth rule
-  is satisfied by the chassis itself).
-  Computer: 8-core CPU; the NVIDIA
-  Jetson Orin module (40-100 TOPS) is
-  an optional extra, priced by sales.
-  THE DOOR IS OPEN: the EDU is the
-  version with secondary development
-  enabled — SDK, ROS 2, Linux. That is
-  why this chassis and not the locked
-  $4,900 / $5,900 versions.
+THE UNIT
+  A real, buyable, programmable
+  upright robot with our brain
+  aboard. The chassis is Unitree's
+  R1 EDU; the mind is Sonny 2.7.
+  She is the deciding mind. The
+  factory controller keeps his
+  balance; she decides where he
+  goes, what he says, and what is
+  real.
 
-THE BRAIN (Sonny 2.7)
-  Sonny 2.7 seats aboard as the mind:
-  she runs on the EDU's development
-  system (the Orin module is her
-  recommended seat — her vision and
-  speech want the TOPS).
-  She does NOT replace his balance:
-  the factory gait controller keeps
-  him standing; 2.7 sits above it as
-  the deciding mind — what to do,
-  where to go, what is real — the same
-  split as Aaron's firewall doctrine:
-  the body keeps its reflexes, the
-  brain keeps the judgment.
-  Her law rides with her: he walks on
-  the Captain's word, detection only,
-  never armed.
+THE CHASSIS (maker's figures)
+  Price $10,500 at the maker's
+  store, plus shipping and duties.
+  Height 1.23 m. Mass 29 kg.
+  26 powered joints: 6 per leg,
+  5 per arm, 2 waist, 2 head.
+  Carry: 2 kg per arm.
+  Senses: binocular camera,
+  microphones, speaker.
+  Development: OPEN — SDK, ROS 2,
+  Linux. This EDU edition is the
+  only R1 that can carry a brain;
+  the locked editions cannot.
+  Radios: WiFi 6 and Bluetooth 5.2,
+  aboard from the factory. Pairing
+  runs through security; the unit
+  is discoverable only on the
+  Captain's word.
 
-THE HONEST NUMBERS
-  One hour a battery is the chassis's
-  own figure — 2.7's thinking is a
-  small draw next to 26 motors, but
-  the hour is the hour. Spares at $500
-  are the endurance plan: swap and go,
-  the Henry doctrine — the swap IS the
-  bigger battery.
-  29 kg and 1.23 m: he is a compact
-  lab-and-home upright, not a lifter.
-  2 kg an arm is a tray, not a crate.
+THE BRAIN
+  Sonny 2.7, complete, rides in the
+  private full version only. Every
+  demo of this build ships with no
+  brain — the demo rule.
+  Her seat: the EDU development
+  system; the optional NVIDIA
+  Jetson Orin module is the
+  recommended hardware seat.
+  Benchmark, counted 2026-12-22:
+  27 of 28 on the AARPOTECH
+  battery. The one miss is the
+  free-queen test's narrow string:
+  she played Nxf3, which also
+  takes the queen.
 
-WHAT HE IS FOR
-  The college build: the cheapest
-  programmable upright in the world
-  with a real mind aboard. Campus
-  demos, lab work, the house's walking
-  ambassador — the one that stands
-  upright and answers.
+THE ONBOARD DRONE
+  A sub-250 g micro quad with
+  guarded props, docked on a charge
+  pad on his back. It charges from
+  his packs while he walks, lifts
+  on the brain's word to about
+  100 feet, ranges a quarter mile
+  out and back, and docks itself
+  coming home. His eyes in the sky.
 
-THE PACKAGE
-  Full version (private): this sheet,
-  the schematics, the portraits, and
-  Sonny 2.7 complete.
-  Demo edition (public): the design
-  only. NO BRAIN — the demo rule.
-  All sales negotiable.
+THE DIAGNOSTIC SYSTEM
+  Full, hooked to the brain.
+  All 26 joints: torque, heat, and
+  current, each named. A peak meter
+  on the power rail. Every pack:
+  cell balance, cycles, true
+  capacity. His gait read against
+  his own baseline — drift reads
+  as a limp, and a limp gets named.
+  The drone checked before every
+  launch. The brain checks her own
+  integrity on the same pass.
+  Preflight before he stands:
+  READY, or the fault named.
+  Nothing fails silently.
 
-ADDENDUM — THE ONBOARD DRONE (2026-12-22)
-  A micro drone rides docked on his back,
-  between the shoulders — the family's
-  pattern, scaled to him.
-  Class: sub-250 g micro quad, guarded
-  props (safe around people, indoors).
-  The dock: a flat pad on the back panel
-  with charge contacts — it charges from
-  his pack while he walks; undocks on
-  the brain's word, docks itself coming
-  home.
-  Its job: his eyes in the sky — up to
-  about 100 feet up, a quarter mile out
-  and back, camera looking down his road
-  before he walks it. At a campus demo
-  it rises, circles, and comes home to
-  his back — the crowd-pleaser.
-  The tax, counted: its weight rides
-  inside his carry margin, and charging
-  it sips the same 199 Wh hour — the
-  brain budgets it like every other
-  draw, and the drone never spends the
-  pack below his own reserve.
-  The law: his aircraft only, flown on
-  the Captain's word, detection and
-  looking only — never a weapon, never
-  another's machine.
+POWER — EVERYTHING WIRED IN
+  One distribution board in the
+  pelvis is the only meeting point.
+  Every source enters it alone,
+  through ideal-diode OR-ing, its
+  own fuse, and a cut-off the
+  brain can throw. Packs are never
+  hard-paralleled.
+  Two rails: Rail 1 the motors,
+  Rail 2 the brain and senses,
+  regulated — the mind does not
+  blink when the muscle strains.
+  Signal rides in its own shielded
+  loom, opposite the power runs.
+  One common ground. Every run
+  labeled at both ends.
+  ABOARD: a ~500 Wh class main
+  pack, low in the pelvis, plus a
+  100-200 Wh class pack in each
+  leg — 700-900 Wh total. The leg
+  packs ride low on purpose: mass
+  down low is a steadier stand.
+  They are a matched pair, watched
+  as a pair.
+  Runtime: roughly 3.5 to 4.5
+  hours class at his ~200 W class
+  walking draw. Of every 100 Wh,
+  about 79 reach the ground as
+  motion; the brain lives on
+  about 5.
+  The factory 199 Wh pack is the
+  first spare in the dock rotation.
 
-ADDENDUM — THE DIAGNOSTIC SYSTEM (2026-12-22)
-  A full diagnostic system, hooked to
-  the brain — the Aaron doctrine, fitted
-  to the little upright.
-  WHAT SHE WATCHES, CONTINUOUSLY:
-  - All 26 joints: torque, temperature,
-    and current draw, each named — a
-    joint running hot or hungry is
-    flagged before it fails, not after.
-  - The bus: a PEAK METER on the power
-    rail — every surge counted, the
-    biggest spike of the day kept.
-  - The pack: cell balance, cycle
-    count, true capacity vs its 199 Wh
-    birth — she knows when a battery is
-    dying before the hour runs short.
-  - Balance: the gait telemetry — sway,
-    step timing, foot pressure — drift
-    from his own baseline reads as a
-    limp, and a limp gets named.
-  - The drone: dock charge state, prop
-    health, its battery — checked before
-    every launch, never after a fall.
-  - Herself: the brain runs her own
-    integrity check on the same pass —
-    the watcher is watched.
-  THE PREFLIGHT: before he stands on
-  the Captain's word, the diagnostic
-  runs the whole list and reports
-  READY or names the fault. No green
-  light, no walk — the house rule from
-  One's chassis, carried down.
-  THE REPORT: any fault is named the
-  moment it shows, in plain words, with
-  its numbers — and the full log is
-  pullable by the technicians through
-  the EDU door. Nothing fails silently
-  on this unit.
+THE KNEES
+  The hardest-worked joints in the
+  body, and the first ones fixed.
+  New joints, found on the market
+  and designated: CubeMars AK10-9
+  V3.0 — 53 Nm peak, 18 Nm rated,
+  9:1 quasi-direct-drive, dual
+  encoders, 940 g, $698.90 each at
+  the maker's store.
+  Generation: the motor is the
+  generator. On braking, lowering,
+  and foot-strike the knees run
+  regenerative, and a pair of
+  supercapacitors on each shin
+  catches the burst — then pays it
+  back to the bus or into the next
+  lift. A few percent of the day
+  returned; recovery, never a loop.
+  The hips keep the uprated
+  +30-40% torque class fit from
+  the improved-motors step.
 
-ADDENDUM — BATTERY PACKS IN THE LEGS,
-FOR BALANCE (2026-12-22, the Captain's
-design)
-  Two add-on packs, one low in each leg
-  — an AARPOTECH fit, not factory.
-  WHY: mass rides LOW. Weight in the
-  legs drops his center of mass toward
-  his feet, and a low center is a
-  steadier stand — the same doctrine as
-  Aaron's belly battery and the college
-  rule (mass between the hips), carried
-  all the way down.
-  THE SPLIT: left and right packs are
-  matched and balanced — the diagnostic
-  watches them as a pair, and a pack
-  fading faster than its twin gets
-  named, because an uneven pair would
-  pull his stance crooked.
-  THE COUNT (class figures): each leg
-  pack in the 100-200 Wh class, so with
-  the factory 199 Wh he carries roughly
-  400-600 Wh class aboard — the hour
-  becomes two to three hours class at
-  his draw, spares doctrine unchanged.
-  THE TAX, STATED PLAIN: legs swing the
-  mass they carry. Hip and knee motors
-  spend more on every step, and the
-  diagnostic's joint watch earns its
-  keep here. The trade is the Captain's:
-  endurance and a steadier stand,
-  bought with swing weight.
-  WIRING: each leg pack feeds the bus
-  up its own leg through a guarded run,
-  cut-offs at both ends of each run —
-  a damaged leg seals its own power off
-  and he stands on the rest.
+THE SOLAR CELLS — THE KEEPER
+  Two telephone-charger solar
+  panels on his back and shoulder
+  yoke, wired through an MPPT
+  controller into the board's
+  charge channel. They are not a
+  power source. Their job is the
+  keeper: keep the CMOS — her
+  settings, clock, and memory of
+  herself — and the battery
+  trickle-charged, in case of an
+  accident. Down, hurt, or shut
+  off in a corner, he still wakes
+  knowing himself, and can call
+  out his position on what the
+  sun handed him.
 
-ADDENDUM — WIRING, FIXED (2026-12-22)
-  Full sheet: R1-EDU-WIRING.txt.
-  Three packs never hard-parallel:
-  all sources meet only at one
-  distribution board in the pelvis,
-  each through ideal-diode OR-ing,
-  its own fuse, and a brain-thrown
-  cut-off. Two rails — motors on one,
-  brain and senses on a regulated
-  second that never flickers. Leg
-  runs are sealed chainflex-class
-  with service loops at hip and knee;
-  signal rides in its own shielded
-  loom, opposite the power. One
-  common ground. Every run labeled
-  at both ends.
+USB CHARGING PORTS
+  A chest panel: 2 USB-C with
+  Power Delivery (65 W class
+  shared) and 2 USB-A, fed from
+  Rail 2 through their own fuse.
+  Metered like every draw; shed
+  before his walking, never
+  instead of it. A charging
+  station that walks to you.
 
-ADDENDUM — IMPROVED MOTORS (2026-12-22)
-  The leg packs bought balance with
-  swing weight; improved motors are
-  how he pays for it and comes out
-  ahead.
-  THE FIT (AARPOTECH spec, paper):
-  uprated actuators at the four
-  load-bearing joints — both hips
-  (pitch) and both knees — in the
-  +30-40% peak-torque class over the
-  factory units. Ankles, waist, arms
-  and head keep the factory class:
-  they never carried the tax, they
-  don't need the muscle.
-  HOW THE TORQUE IS BOUGHT: a deeper
-  reduction in the drive, not a
-  bigger motor shell — same mounts,
-  same envelope, more leverage. The
-  honest price of reduction is top
-  joint speed: he trades a little
-  quickness at the extremes for
-  strength through the working
-  range, where a carrying machine
-  actually lives.
-  WHAT IT BUYS, COUNTED IN KIND:
-  - The leg packs stop being a tax
-    and become pure gain: the
-    stronger hips and knees swing
-    them without eating the margin.
-  - His 2 kg-per-arm carry stops
-    being a careful number and
-    becomes a working one — squat,
-    lift, stand, with reserve.
-  - Stairs and curbs move from the
-    edge of the envelope to the
-    middle of it.
-  THE COSTS, PLAIN: peak draw rises
-  with torque — the peak meter and
-  the diagnostic's joint watch were
-  put in BEFORE this step, on
-  purpose, so the stronger joints
-  are metered from their first day.
-  Heat rises too; the uprated units
-  carry the bigger thermal path, and
-  a hot joint still gets named.
-  THE FACTORY TRUTH: the R1's stock
-  actuators are sealed units — this
-  fit is an engineering change, done
-  on the bench with the EDU door
-  open, not a settings change. It is
-  specced here as the design; the
-  warranty conversation belongs to
-  whoever turns the wrenches.
+THE DOCKING STATION
+  A floor dock he backs into.
+  Guides settle his feet; contacts
+  charge all three packs in place,
+  each on its own channel. Two
+  spare-pack bays charge in
+  rotation. The drone has a pad
+  on the dock too. While he sleeps
+  the diagnostic runs its deep
+  pass and the report waits for
+  morning. Updates arrive through
+  the dock's wired link only,
+  verified before install. A
+  status light reads across the
+  room: charging, ready, fault.
 
-ADDENDUM — USB CHARGING PORTS (2026-12-22)
-  A port panel on his chest plate —
-  the Aaron pattern: the unit that
-  carries power shares it.
-  THE PANEL:
-  - 2 x USB-C, Power Delivery —
-    65 W class shared, enough for a
-    laptop sipping or a phone fast-
-    charging.
-  - 2 x USB-A — the legacy plugs
-    everybody still carries a cable
-    for.
-  - One panel, weather-flapped,
-    labeled. Nothing dangles.
-  THE WIRING (already fixed for it):
-  the ports feed from RAIL 2 — the
-  regulated rail — through their own
-  fuse off the distribution board.
-  A shorted cable or a greedy device
-  trips the USB fuse and nothing
-  else: the brain rail behind it
-  never flickers, because the ports
-  hang off the rail through the
-  fuse, not off the brain.
-  THE BUDGET, COUNTED: USB draw is
-  metered like every other draw, and
-  the brain sheds loads in order —
-  drone charging first, USB second,
-  his own walking never. A stranger's
-  phone does not get to strand him.
-  THE POINT OF IT: at a demo, on a
-  campus, in a blackout, the little
-  upright is a charging station that
-  walks to you. Service power is the
-  family trade — Aaron carries it to
-  dead computers; he carries it to
-  dead phones.
+THE LAW
+  He walks on the Captain's word.
+  Detection only, never armed.
+  The brain decides what data is
+  real. The body keeps its balance;
+  the Captain keeps them both.
 
-ADDENDUM — THE DOCKING STATION (2026-12-22)
-  His home base: a floor dock he
-  backs into, in the corner of the
-  lab or the hall.
-  THE DOCK:
-  - Alignment guides on the floor
-    plate — he steps in, the guides
-    settle his feet, contacts meet
-    at his back and both legs.
-  - Charges ALL THREE packs in place
-    — factory and both leg packs —
-    each on its own channel through
-    the distribution board's rules:
-    balanced, metered, never forced.
-  - Two spare-pack bays on the dock
-    itself, charging in rotation —
-    a fresh pair is always waiting.
-    The swap doctrine, homed.
-  - The drone's pad is on the dock
-    too: when he is home, the drone
-    can ride the dock instead of his
-    back and charge from the wall.
-  THE DOCKED HOURS WORK:
-  - The diagnostic runs its deep
-    pass while he sleeps — full joint
-    sweep, pack health, the day's
-    peak-meter record — and the
-    report waits for the morning.
-  - A wired link in the dock is his
-    update road: updates arrive
-    through the wire, verified, then
-    installed — the Aaron rule, no
-    updates over the air into a
-    walking machine.
-  - A status light on the dock,
-    readable across the room:
-    charging, ready, or fault —
-    named in color before a word
-    is spoken.
-  THE LAW OF THE DOCK: he goes home
-  on the brain's word or the
-  Captain's — low pack, end of
-  task, or fault named, the dock
-  is where he answers to all three.
+PAPERS IN THIS PACKAGE
+  R1-EDU-SPEC.txt (this sheet)
+  R1-EDU-WIRING.txt
+  R1-EDU-POWER-FINAL.txt
+  BENCHMARK-R1-EDU-BUILD-2026-12-22.txt
+  DIAGNOSTIC-R1-EDU-BUILD-2026-12-22.txt
+  R1-EDU-PARTS-PRICE.txt (full only)
+  r1-edu-schematic.png
+  r1-edu-with-2.7.webp (the product
+  picture), r1-edu-with-drone.webp,
+  r1-edu-stats-card.png
+  sonny-complete-2.7.zip (full only)
 
-ADDENDUM — THE KNEES, FIXED (2026-12-22)
-  The knees were the weak point: on a
-  biped the knee is the hardest-worked
-  joint in the body — it holds him in
-  stance, swings the leg in stride,
-  and now carries the leg packs'
-  swing weight through every step.
-  THE MATH (counted): at 29 kg plus
-  packs, a deep squat puts roughly
-  50 Nm class of peak demand on each
-  knee. Humanoid knee guidance for
-  this class runs 55-90 Nm. The
-  factory knee was never specced
-  with headroom for our build.
-  THE FIX — NEW KNEE JOINTS FOUND
-  AND DESIGNATED:
-  THE PICK: CubeMars AK10-9 V3.0 KV60
-  - 53 Nm peak / 18 Nm rated, 9:1
-    quasi-direct-drive, 48 V
-  - Dual magnetic encoders (motor
-    side + output side): the output
-    encoder reads true joint torque —
-    foot-ground contact and load show
-    up in the numbers, and the
-    diagnostic's joint watch gets
-    real knees to watch
-  - Backdrivable: a QDD knee gives
-    at foot strike and absorbs the
-    shock a stiff gearbox would
-    send up the leg
-  - 940 g, 98 mm across; $698.90 at
-    the maker's own store (checked
-    Dec 2026) — two knees: $1,397.80
-  THE RUNNERS-UP (real, buyable):
-  - Damiao DM-J10010-2EC: 150 Nm
-    peak / 40 rated, ~$455 — the
-    torque monster; the maker's own
-    documents disagree with each
-    other on figures, so it is the
-    spare pick, not the first
-  - RobStride RS-04: 120 Nm peak /
-    40 rated, ~$255 — cheapest
-    strength on the shelf, same
-    vendor-paper caution
-  - Unitree's own GO-M8010-6
-    (23.7 Nm, $369) and A1 (33.5 Nm,
-    $499): honest motors, too light
-    for this knee under our load
-  THE HONEST FITTING NOTES: the
-  AK10-9's 98 mm envelope is wider
-  than the stock knee — thigh and
-  shin shells are reworked around
-  it on the bench (paper). The swap
-  is an engineering change through
-  the EDU door, like the improved
-  motors ruling. The hips keep the
-  uprated class from the motors
-  step; the knees now carry a named
-  joint with a maker's number.
-
-ADDENDUM — MICRO GENERATORS IN THE
-KNEES, WITH CAPACITORS (2026-12-22,
-the Captain's design, thought through)
-  The Captain's call: micro generators
-  in the new CubeMars knees, with a
-  couple of capacitors. Here is the
-  honest mechanism, the house way:
-  THE MOTOR IS THE GENERATOR. The
-  AK10-9 is a motor — and a motor
-  turned by the joint IS a generator.
-  Every time the knee does negative
-  work — lowering him into a squat,
-  braking the swing leg, absorbing
-  foot-strike — the joint pushes
-  back, and the drive runs in
-  regenerative mode: that push
-  becomes current, sent home to the
-  bus through the distribution
-  board. No second machine is
-  cracked into the sealed unit —
-  you do not open a $699 factory
-  joint; you run it the way it was
-  built to run.
-  THE CAPACITORS CATCH THE BURST.
-  Regen arrives in spikes — a foot
-  strike is a fraction of a second —
-  and a battery cannot always drink
-  that fast. So a pair of super-
-  capacitors rides on the shin shell
-  beside each knee: the spike lands
-  in the caps first, then bleeds
-  back to the bus at a rate the
-  packs can take — or gets spent
-  directly on the next lift, knee
-  paying knee. Two per knee, four
-  aboard, each pair metered by the
-  diagnostic (a fading capacitor
-  loses capacity slowly, and slow
-  fades get named early).
-  THE COUNT, HONEST: about a fifth
-  of gait energy is negative work
-  at the knees; catching roughly
-  two-thirds of it returns a few
-  percent of endurance on the flat,
-  more in stop-and-start work and
-  going down stairs — the day is
-  full of lowerings. It is recovery,
-  never a loop: the caps give back
-  only what the knee first spent.
-  THE SECOND GAIN: the caps eat the
-  regen spikes that would otherwise
-  hit the bus raw — the peak meter's
-  worst spikes soften, and Rail 2
-  (the brain's rail) stays calm.
-  Generation, storage, and manners,
-  in one fit.
-
-ADDENDUM — TWO SOLAR CELLS, WIRED IN,
-AND A BIGGER BATTERY (2026-12-22,
-the Captain's order)
-  THREE MOVES, ONE POWER STORY.
-  1) TWO SOLAR TELEPHONE PANELS.
-  Two telephone-charger solar cells —
-  the Aaron phone-panel pattern,
-  doubled — mounted as a pair on his
-  back and shoulder yoke, where the
-  sky can see them standing, walking,
-  or docked. 10-20 W class each,
-  20-40 W peak the pair.
-  2) WIRED INTO THE BATTERY — THE
-  RIGHT WAY. Solar never touches a
-  lithium cell raw. The panels feed
-  a small MPPT charge controller,
-  the controller feeds the
-  distribution board's charge
-  channel, and the board meters the
-  trickle into the packs under the
-  same rules as the dock — balanced,
-  fused, cut off if anything reads
-  wrong. Sunlight becomes pack
-  charge through the front door,
-  never through a wall.
-  THE COUNT: on a Michigan day the
-  pair gathers roughly 100-200 Wh
-  class — a parked day in the sun
-  hands him back most of a factory
-  pack. Walking, it is a sip, not a
-  meal — stated plain. Its real jobs:
-  the parked watch, the docked
-  corner, and the day everything
-  else is empty (the family's
-  last-resort doctrine, small
-  edition: the sun keeps the brain's
-  keeper warm).
-  3) A BIGGER BATTERY. The factory
-  199 Wh main pack is replaced by a
-  ~500 Wh class pack in the same
-  bay — low in the pelvis, mass
-  between the hips where the
-  balance doctrine wants it.
-  TOTAL ABOARD NOW: ~500 Wh main +
-  100-200 Wh class per leg =
-  700-900 Wh class. At his ~200 W
-  class walking draw, the hour
-  becomes roughly THREE TO FOUR
-  HOURS class — and the hot-swap
-  and dock doctrines stand: spares
-  rotate, the dock charges all
-  channels, the diagnostic watches
-  the bigger pack cell by cell
-  like every other.
-  The factory 199 Wh pack is not
-  wasted: it becomes the first
-  spare in the dock's rotation.
-
-ADDENDUM — THE SOLAR CELLS' TRUE JOB
-(2026-12-22, the Captain's word)
-  Stated plain so nobody mistakes
-  them for a power source: the two
-  solar cells are the KEEPER.
-  Their job is to keep the CMOS —
-  the brain's keeper cell, her
-  settings, her clock, her memory
-  of herself — and the battery
-  trickle-charged, IN CASE OF AN
-  ACCIDENT.
-  The picture: he falls, he is
-  knocked down, he is shut down
-  hurt in a corner somewhere. The
-  main packs can die. He cannot
-  wake up dead-headed: as long as
-  daylight reaches those two cells,
-  the keeper stays warm, the packs
-  sip their trickle, and when the
-  power comes back — or a hand
-  finds him — she wakes knowing
-  her settings, her clock, and
-  herself, and can call out her
-  position on whatever charge the
-  sun has handed her.
-  The same doctrine as Aaron's
-  sixth panel — the CMOS panel was
-  the blanket's first duty there;
-  here it is the cells' whole job.
-  Everything else the sun gives
-  him is a bonus. This is the
-  assignment.
+All sales negotiable. Nothing has
+been bought; this is a design
+build on a buyable chassis.
