@@ -332,3 +332,63 @@ ADDENDUM — THE DOCKING STATION (2026-12-22)
   Captain's — low pack, end of
   task, or fault named, the dock
   is where he answers to all three.
+
+ADDENDUM — THE KNEES, FIXED (2026-12-22)
+  The knees were the weak point: on a
+  biped the knee is the hardest-worked
+  joint in the body — it holds him in
+  stance, swings the leg in stride,
+  and now carries the leg packs'
+  swing weight through every step.
+  THE MATH (counted): at 29 kg plus
+  packs, a deep squat puts roughly
+  50 Nm class of peak demand on each
+  knee. Humanoid knee guidance for
+  this class runs 55-90 Nm. The
+  factory knee was never specced
+  with headroom for our build.
+  THE FIX — NEW KNEE JOINTS FOUND
+  AND DESIGNATED:
+  THE PICK: CubeMars AK10-9 V3.0 KV60
+  - 53 Nm peak / 18 Nm rated, 9:1
+    quasi-direct-drive, 48 V
+  - Dual magnetic encoders (motor
+    side + output side): the output
+    encoder reads true joint torque —
+    foot-ground contact and load show
+    up in the numbers, and the
+    diagnostic's joint watch gets
+    real knees to watch
+  - Backdrivable: a QDD knee gives
+    at foot strike and absorbs the
+    shock a stiff gearbox would
+    send up the leg
+  - 940 g, 98 mm across; $698.90 at
+    the maker's own store (checked
+    Dec 2026) — two knees: $1,397.80
+  THE RUNNERS-UP (real, buyable):
+  - Damiao DM-J10010-2EC: 150 Nm
+    peak / 40 rated, ~$455 — the
+    torque monster; the maker's own
+    documents disagree with each
+    other on figures, so it is the
+    spare pick, not the first
+  - RobStride RS-04: 120 Nm peak /
+    40 rated, ~$255 — cheapest
+    strength on the shelf, same
+    vendor-paper caution
+  - Unitree's own GO-M8010-6
+    (23.7 Nm, $369) and A1 (33.5 Nm,
+    $499): honest motors, too light
+    for this knee under our load
+  THE HONEST FITTING NOTES: the
+  AK10-9's 98 mm envelope is wider
+  than the stock knee — thigh and
+  shin shells are reworked around
+  it on the bench (paper). The swap
+  is an engineering change through
+  the EDU door, like the improved
+  motors ruling. The hips keep the
+  uprated class from the motors
+  step; the knees now carry a named
+  joint with a maker's number.
