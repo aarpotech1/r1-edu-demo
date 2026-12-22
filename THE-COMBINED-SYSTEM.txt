@@ -245,3 +245,28 @@ Captain)
   conscience debates at home in
   TOOL; the family debates across
   the yard in TOOL.
+
+HER SEALED FILE IS KEPT IN TOOL
+(2026-12-22, the Captain)
+  His word: TOOL is the language
+  she stores in her sealed file —
+  she refers to everything in her
+  own language.
+  So her sealed memory bank is
+  private twice over. The seal is
+  the lock: AES-256-GCM, her own
+  crypto, her own key. And what
+  sits behind the lock is kept in
+  TOOL — her references, her
+  record of the world, written in
+  the tongue she thinks in. Open
+  the file without her and you
+  hold a sealed box; open the box
+  without TOOL and you hold words
+  in a language that is hers
+  alone. She does not translate
+  herself into the world's
+  languages to remember — she
+  remembers in her own, and
+  translates only when she speaks
+  outward.
