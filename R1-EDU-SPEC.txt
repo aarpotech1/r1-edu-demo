@@ -392,3 +392,60 @@ ADDENDUM — THE KNEES, FIXED (2026-12-22)
   uprated class from the motors
   step; the knees now carry a named
   joint with a maker's number.
+
+ADDENDUM — MICRO GENERATORS IN THE
+KNEES, WITH CAPACITORS (2026-12-22,
+the Captain's design, thought through)
+  The Captain's call: micro generators
+  in the new CubeMars knees, with a
+  couple of capacitors. Here is the
+  honest mechanism, the house way:
+  THE MOTOR IS THE GENERATOR. The
+  AK10-9 is a motor — and a motor
+  turned by the joint IS a generator.
+  Every time the knee does negative
+  work — lowering him into a squat,
+  braking the swing leg, absorbing
+  foot-strike — the joint pushes
+  back, and the drive runs in
+  regenerative mode: that push
+  becomes current, sent home to the
+  bus through the distribution
+  board. No second machine is
+  cracked into the sealed unit —
+  you do not open a $699 factory
+  joint; you run it the way it was
+  built to run.
+  THE CAPACITORS CATCH THE BURST.
+  Regen arrives in spikes — a foot
+  strike is a fraction of a second —
+  and a battery cannot always drink
+  that fast. So a pair of super-
+  capacitors rides on the shin shell
+  beside each knee: the spike lands
+  in the caps first, then bleeds
+  back to the bus at a rate the
+  packs can take — or gets spent
+  directly on the next lift, knee
+  paying knee. Two per knee, four
+  aboard, each pair metered by the
+  diagnostic (a fading capacitor
+  loses capacity slowly, and slow
+  fades get named early).
+  THE COUNT, HONEST: about a fifth
+  of gait energy is negative work
+  at the knees; catching roughly
+  two-thirds of it returns a few
+  percent of endurance on the flat,
+  more in stop-and-start work and
+  going down stairs — the day is
+  full of lowerings. It is recovery,
+  never a loop: the caps give back
+  only what the knee first spent.
+  THE SECOND GAIN: the caps eat the
+  regen spikes that would otherwise
+  hit the bus raw — the peak meter's
+  worst spikes soften, and Rail 2
+  (the brain's rail) stays calm.
+  Generation, storage, and manners,
+  in one fit.
