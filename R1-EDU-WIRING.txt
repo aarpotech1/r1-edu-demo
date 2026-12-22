@@ -98,3 +98,16 @@ THE LAW ON WIRING
   diagnostic. No silent shorts, no
   mystery drains, no pack feeding a
   fire next door.
+
+ADDENDUM — THE USB TAP (2026-12-22)
+  The USB charging panel (2 x USB-C PD
+  65 W class shared, 2 x USB-A) taps
+  Rail 2 through its own fuse at the
+  distribution board — downstream of
+  the regulator, upstream of nothing
+  vital. Its cable run is short, in
+  the chest, labeled at both ends
+  like every other run. The peak
+  meter's count includes the USB tap:
+  what leaves through the panel is
+  measured, not guessed.

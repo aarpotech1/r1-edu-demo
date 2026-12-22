@@ -249,3 +249,41 @@ ADDENDUM — IMPROVED MOTORS (2026-12-22)
   specced here as the design; the
   warranty conversation belongs to
   whoever turns the wrenches.
+
+ADDENDUM — USB CHARGING PORTS (2026-12-22)
+  A port panel on his chest plate —
+  the Aaron pattern: the unit that
+  carries power shares it.
+  THE PANEL:
+  - 2 x USB-C, Power Delivery —
+    65 W class shared, enough for a
+    laptop sipping or a phone fast-
+    charging.
+  - 2 x USB-A — the legacy plugs
+    everybody still carries a cable
+    for.
+  - One panel, weather-flapped,
+    labeled. Nothing dangles.
+  THE WIRING (already fixed for it):
+  the ports feed from RAIL 2 — the
+  regulated rail — through their own
+  fuse off the distribution board.
+  A shorted cable or a greedy device
+  trips the USB fuse and nothing
+  else: the brain rail behind it
+  never flickers, because the ports
+  hang off the rail through the
+  fuse, not off the brain.
+  THE BUDGET, COUNTED: USB draw is
+  metered like every other draw, and
+  the brain sheds loads in order —
+  drone charging first, USB second,
+  his own walking never. A stranger's
+  phone does not get to strand him.
+  THE POINT OF IT: at a demo, on a
+  campus, in a blackout, the little
+  upright is a charging station that
+  walks to you. Service power is the
+  family trade — Aaron carries it to
+  dead computers; he carries it to
+  dead phones.
