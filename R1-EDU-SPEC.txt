@@ -1,0 +1,76 @@
+THE R1 EDU BUILD — SONNY 2.7 ABOARD
+AARPOTECH. A real, buyable upright
+chassis with our brain in it.
+Paper build — nothing bought.
+
+THE CHASSIS (Unitree R1 EDU, maker's
+own published figures, checked
+Dec 22, 2026)
+  Price: $10,500 (Unitree store, EDU
+  Standard Edition) + shipping
+  $300-1,200 + duties.
+  Height 1.23 m. Mass 29 kg with battery.
+  26 powered joints: 6 per leg, 5 per
+  arm, 2 waist, 2 head (up to 40 with
+  options). Payload 2 kg per arm.
+  Battery: 199 Wh quick-release, about
+  1 hour, hot-swappable; spares $500.
+  Eyes/ears: binocular camera, mic
+  array, speaker. Radios: WiFi 6,
+  Bluetooth 5.2 — aboard from the
+  factory (the standing Bluetooth rule
+  is satisfied by the chassis itself).
+  Computer: 8-core CPU; the NVIDIA
+  Jetson Orin module (40-100 TOPS) is
+  an optional extra, priced by sales.
+  THE DOOR IS OPEN: the EDU is the
+  version with secondary development
+  enabled — SDK, ROS 2, Linux. That is
+  why this chassis and not the locked
+  $4,900 / $5,900 versions.
+
+THE BRAIN (Sonny 2.7)
+  Sonny 2.7 seats aboard as the mind:
+  she runs on the EDU's development
+  system (the Orin module is her
+  recommended seat — her vision and
+  speech want the TOPS).
+  She does NOT replace his balance:
+  the factory gait controller keeps
+  him standing; 2.7 sits above it as
+  the deciding mind — what to do,
+  where to go, what is real — the same
+  split as Aaron's firewall doctrine:
+  the body keeps its reflexes, the
+  brain keeps the judgment.
+  Her law rides with her: he walks on
+  the Captain's word, detection only,
+  never armed.
+
+THE HONEST NUMBERS
+  One hour a battery is the chassis's
+  own figure — 2.7's thinking is a
+  small draw next to 26 motors, but
+  the hour is the hour. Spares at $500
+  are the endurance plan: swap and go,
+  the Henry doctrine — the swap IS the
+  bigger battery.
+  29 kg and 1.23 m: he is a compact
+  lab-and-home upright, not a lifter.
+  2 kg an arm is a tray, not a crate.
+
+WHAT HE IS FOR
+  The college build: the cheapest
+  programmable upright in the world
+  with a real mind aboard. Campus
+  demos, lab work, the house's walking
+  ambassador — the one that stands
+  upright and answers.
+
+THE PACKAGE
+  Full version (private): this sheet,
+  the schematics, the portraits, and
+  Sonny 2.7 complete.
+  Demo edition (public): the design
+  only. NO BRAIN — the demo rule.
+  All sales negotiable.
