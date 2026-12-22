@@ -449,3 +449,61 @@ the Captain's design, thought through)
   (the brain's rail) stays calm.
   Generation, storage, and manners,
   in one fit.
+
+ADDENDUM — TWO SOLAR CELLS, WIRED IN,
+AND A BIGGER BATTERY (2026-12-22,
+the Captain's order)
+  THREE MOVES, ONE POWER STORY.
+  1) TWO SOLAR TELEPHONE PANELS.
+  Two telephone-charger solar cells —
+  the Aaron phone-panel pattern,
+  doubled — mounted as a pair on his
+  back and shoulder yoke, where the
+  sky can see them standing, walking,
+  or docked. 10-20 W class each,
+  20-40 W peak the pair.
+  2) WIRED INTO THE BATTERY — THE
+  RIGHT WAY. Solar never touches a
+  lithium cell raw. The panels feed
+  a small MPPT charge controller,
+  the controller feeds the
+  distribution board's charge
+  channel, and the board meters the
+  trickle into the packs under the
+  same rules as the dock — balanced,
+  fused, cut off if anything reads
+  wrong. Sunlight becomes pack
+  charge through the front door,
+  never through a wall.
+  THE COUNT: on a Michigan day the
+  pair gathers roughly 100-200 Wh
+  class — a parked day in the sun
+  hands him back most of a factory
+  pack. Walking, it is a sip, not a
+  meal — stated plain. Its real jobs:
+  the parked watch, the docked
+  corner, and the day everything
+  else is empty (the family's
+  last-resort doctrine, small
+  edition: the sun keeps the brain's
+  keeper warm).
+  3) A BIGGER BATTERY. The factory
+  199 Wh main pack is replaced by a
+  ~500 Wh class pack in the same
+  bay — low in the pelvis, mass
+  between the hips where the
+  balance doctrine wants it.
+  TOTAL ABOARD NOW: ~500 Wh main +
+  100-200 Wh class per leg =
+  700-900 Wh class. At his ~200 W
+  class walking draw, the hour
+  becomes roughly THREE TO FOUR
+  HOURS class — and the hot-swap
+  and dock doctrines stand: spares
+  rotate, the dock charges all
+  channels, the diagnostic watches
+  the bigger pack cell by cell
+  like every other.
+  The factory 199 Wh pack is not
+  wasted: it becomes the first
+  spare in the dock's rotation.
