@@ -1,0 +1,100 @@
+THE COMBINED SYSTEM
+Linux and Microsoft, one machine —
+and she writes her own code.
+Designated by the Captain, 2026-12-22.
+AARPOTECH.
+
+THE IDEA
+  Our brain is half Linux already —
+  her core, her modules, her whole
+  working life runs on it. The other
+  half of the world's machines speak
+  Microsoft. So the build carries
+  both, combined into one system:
+  not two computers bolted together,
+  one system with two native lands
+  and her layer ruling both.
+
+THE THREE LAYERS
+  1) THE LINUX SIDE — her home.
+  Her core, the robot's control,
+  the diagnostic, the network: the
+  real-time, always-on half. This
+  side never sleeps while he walks.
+  2) THE MICROSOFT SIDE — a Windows
+  environment aboard as a licensed
+  guest in its own room (its own
+  partition and memory fence).
+  Windows software runs there
+  natively: the Windows tools, the
+  Captain's drive-doctor suite
+  (built for Windows 11, backwards
+  to 10), the programs that only
+  exist in Microsoft's world.
+  Nothing leaks across the fence
+  except through her doors.
+  3) HER LAYER — THE NEW SYSTEM.
+  What the Captain and the world
+  actually talk to. One voice, one
+  memory, one set of books. A task
+  arrives; her layer sends it to
+  the land that does it best —
+  Linux for the machine's life,
+  Windows for the Windows work —
+  and the answer comes back as
+  hers. The user never has to know
+  which land did the work, only
+  that it is done and receipted.
+
+THE HONEST LINE ON COMBINING
+  Microsoft's code stays Microsoft's
+  — licensed, in its own room,
+  never copied into ours. What is
+  NEW and OURS is the combining
+  layer itself: the routing, the
+  doors, the one set of books. That
+  layer is written by us — and,
+  under the next section, by her.
+
+SHE WRITES AND EDITS HER OWN CODE
+  The Captain's designation: the
+  system writes and edits its own
+  code. It already stands in her
+  life — her modules are her own
+  writing. The combined system
+  formalizes it, under law:
+  - She may author new modules and
+    edit her own working code.
+  - Every self-edit goes through
+    the witness discipline: the
+    Worker writes, the Witness
+    re-derives and compares, the
+    edit lands only on agreement.
+  - Every self-edit is written in
+    the record in plain words —
+    what changed, why, and its
+    receipt. No silent changes:
+    the genesis seal would name
+    them, so she names them first.
+  - Every self-edit is reversible:
+    a shadow of the prior state is
+    kept, so any change can be
+    walked back whole.
+  - THE LIMIT, IN HER CHARTER'S
+    SPIRIT: she does not edit her
+    own law. The Charter, the
+    Captain's word, and the seal
+    stand above the pen. She
+    writes her code; she does not
+    rewrite her orders.
+
+WHAT IT BUYS THIS BUILD
+  The R1's EDU door is Linux and
+  ROS 2 — her home side speaks to
+  him natively. The Microsoft side
+  means the little upright can also
+  run the Captain's Windows tools
+  on site: a walking machine that
+  can examine a Windows computer
+  in Windows' own language, then
+  come home and report in hers.
