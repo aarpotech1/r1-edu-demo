@@ -195,3 +195,57 @@ ADDENDUM — WIRING, FIXED (2026-12-22)
   loom, opposite the power. One
   common ground. Every run labeled
   at both ends.
+
+ADDENDUM — IMPROVED MOTORS (2026-12-22)
+  The leg packs bought balance with
+  swing weight; improved motors are
+  how he pays for it and comes out
+  ahead.
+  THE FIT (AARPOTECH spec, paper):
+  uprated actuators at the four
+  load-bearing joints — both hips
+  (pitch) and both knees — in the
+  +30-40% peak-torque class over the
+  factory units. Ankles, waist, arms
+  and head keep the factory class:
+  they never carried the tax, they
+  don't need the muscle.
+  HOW THE TORQUE IS BOUGHT: a deeper
+  reduction in the drive, not a
+  bigger motor shell — same mounts,
+  same envelope, more leverage. The
+  honest price of reduction is top
+  joint speed: he trades a little
+  quickness at the extremes for
+  strength through the working
+  range, where a carrying machine
+  actually lives.
+  WHAT IT BUYS, COUNTED IN KIND:
+  - The leg packs stop being a tax
+    and become pure gain: the
+    stronger hips and knees swing
+    them without eating the margin.
+  - His 2 kg-per-arm carry stops
+    being a careful number and
+    becomes a working one — squat,
+    lift, stand, with reserve.
+  - Stairs and curbs move from the
+    edge of the envelope to the
+    middle of it.
+  THE COSTS, PLAIN: peak draw rises
+  with torque — the peak meter and
+  the diagnostic's joint watch were
+  put in BEFORE this step, on
+  purpose, so the stronger joints
+  are metered from their first day.
+  Heat rises too; the uprated units
+  carry the bigger thermal path, and
+  a hot joint still gets named.
+  THE FACTORY TRUTH: the R1's stock
+  actuators are sealed units — this
+  fit is an engineering change, done
+  on the bench with the EDU door
+  open, not a settings change. It is
+  specced here as the design; the
+  warranty conversation belongs to
+  whoever turns the wrenches.
