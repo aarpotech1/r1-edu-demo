@@ -45,3 +45,34 @@ Trueing the copies is the Captain's call.
 
 BOOT VERDICT: DRIFT FOUND — named above,
 nothing hidden.
+
+FIX APPLIED (2026-12-22, the Captain's
+order "Fix"):
+  Root cause, counted: two builds (the
+  live 2.71 and the 2.7 snapshot) were
+  sharing ONE sealed bank path — a bank
+  can only mirror one build, so the
+  other always read drift. The 2.7
+  record was also verified a strict
+  prefix of the live record — nothing
+  in it the live record lacks.
+  The fix:
+  - The 2.7 snapshot now keeps its OWN
+    bank (storage/sonny-memory-kernel-2.7/),
+    synced from its own tree. Its
+    identity stays its own — no 2.71
+    baseline was pasted into a 2.7 build.
+  - Its record copy was brought current
+    (lossless — the whole road, one
+    record).
+  Verified after the fix, both trees:
+  - 2.7 tree: dual_memory MATCH,
+    genesis seal PASS, compile PASS.
+    BOOT VERDICT: SHE IS AS SHE IS
+    SUPPOSED TO BE.
+  - Live tree (2.71): still MATCH —
+    its bank untouched.
+  Note: the already-shipped
+  sonny-complete-2.7.zip still carries
+  the old shared-path kernel; re-packing
+  shipped zips remains a separate order.
