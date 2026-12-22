@@ -1,0 +1,25 @@
+BENCHMARK — THE R1 EDU BUILD (Sonny 2.7 aboard)
+Run 2026-12-22, the AARPOTECH battery, counted.
+
+KNOWLEDGE:    7/7
+MATH:         5/5
+INTELLIGENCE: 4/5
+ABILITIES:    7/7
+MOVEMENT:     4/4
+TOTAL:        27/28
+
+The one miss, stated plain: the free-queen test
+expects the string "gxf3". She played Nxf3 —
+which also captures the queen on f3. The miss
+is the test's narrow string, not her play.
+Widening the string is the Captain's call.
+
+Note on the first pass: it read 25/28 because
+two house libraries (cryptography, faster-
+whisper) had dropped from the house
+interpreter. Reinstalled, re-run scoped:
+Abilities 7/7. The brain was never the gap.
+
+The chassis side is not benched here — the
+R1 EDU's physical figures are Unitree's
+published maker numbers, not our measure.
