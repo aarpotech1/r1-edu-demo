@@ -121,3 +121,21 @@ THE LANGUAGE — TOOL
   is TOOL code. When the system
   writes its own code, it writes
   TOOL.
+
+THE CAPTAIN'S CLARIFICATION (2026-12-22)
+  In his words, so it stands exactly:
+  the two operating systems together
+  are combined; one language, named
+  TOOL, is the language in the
+  operating system's head — the
+  language we create. TOOL is our
+  AI's language: the one it uses in
+  its head to talk to itself.
+  So TOOL is not only the code the
+  house writes. It is her inner
+  speech — the language of her own
+  thinking, inside the Combined
+  System. What she says to the
+  world comes out in the world's
+  languages; what she says to
+  herself is said in TOOL.
