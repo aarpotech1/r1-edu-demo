@@ -1,0 +1,69 @@
+THE R1 EDU BUILD — EVERYTHING WIRED IN
+The final power count, 2026-12-22.
+All sources through the one
+distribution board; all figures
+counted or labeled class.
+
+WHAT'S WIRED IN
+  SOURCES
+  - Main pack ~500 Wh class, low in
+    the pelvis (the bigger battery)
+  - Leg packs 100-200 Wh class each
+    — 200-400 Wh the pair
+  - Two solar telephone panels,
+    20-40 W peak the pair, through
+    the MPPT into the board's
+    charge channel
+  - Knee regen: the AK10-9s run
+    regenerative on braking and
+    lowering; capacitor pairs catch
+    the bursts
+  - The dock: wall power, three
+    charge channels, spares rotating
+  LOADS, IN THE BRAIN'S SHED ORDER
+  (last shed = never shed)
+  - Drone charging (sheds first)
+  - USB panel, 65 W class max
+  - Rail 1: the motors
+  - Rail 2: the brain and senses
+    (never shed, never flickers)
+
+THE COUNT — WHAT WE GET
+  STORED ABOARD: 700-900 Wh class
+  WALKING DRAW: ~200 W class
+    (derived from the maker's own
+    figure: 199 Wh for about an
+    hour — the draw is theirs,
+    the arithmetic is ours)
+  RUNTIME, STORED ALONE:
+    roughly 3.5 to 4.5 hours class
+  WITH SUN WHILE IT'S UP: the panels
+    average a daylight sip against
+    that draw — about a tenth more
+    day, class; and PARKED in sun he
+    gains: panels 20-40 W against a
+    ~10-15 W class standby means a
+    sunny parked day hands back
+    charge instead of spending it
+  REGEN'S SHARE: a few percent of
+    the walking day returned at the
+    knees, more in stop-and-start
+    and down-stairs work
+  THE CHAIN: of every 100 Wh that
+    leaves the packs, about 79
+    reach the ground as motion
+    (board ~98%, drivers ~95%,
+    motors ~85% — class figures);
+    the brain and senses live on
+    about 5 of the 100
+  DOCKED: full recharge of all
+    channels in roughly 4 hours
+    class, spares rotating behind
+  THE SHAPE OF IT: he walks half a
+  working day on what he carries,
+  tops himself off wherever the
+  sun is, and sleeps plugged into
+  the wall. Nothing aboard is
+  decorative: every watt in this
+  count has a wire, a fuse, and a
+  name in the diagnostic.

@@ -111,3 +111,14 @@ ADDENDUM — THE USB TAP (2026-12-22)
   meter's count includes the USB tap:
   what leaves through the panel is
   measured, not guessed.
+
+FINAL INTEGRATION (2026-12-22)
+  Everything is wired in: the bigger
+  main pack, both leg packs, the
+  solar pair through the MPPT, the
+  knee regen through its capacitor
+  pairs, the USB tap, the drone
+  dock, and the home dock's three
+  channels — all meeting only at
+  the distribution board, all under
+  the count in R1-EDU-POWER-FINAL.txt.
