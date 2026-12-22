@@ -141,3 +141,40 @@ ADDENDUM — THE DIAGNOSTIC SYSTEM (2026-12-22)
   pullable by the technicians through
   the EDU door. Nothing fails silently
   on this unit.
+
+ADDENDUM — BATTERY PACKS IN THE LEGS,
+FOR BALANCE (2026-12-22, the Captain's
+design)
+  Two add-on packs, one low in each leg
+  — an AARPOTECH fit, not factory.
+  WHY: mass rides LOW. Weight in the
+  legs drops his center of mass toward
+  his feet, and a low center is a
+  steadier stand — the same doctrine as
+  Aaron's belly battery and the college
+  rule (mass between the hips), carried
+  all the way down.
+  THE SPLIT: left and right packs are
+  matched and balanced — the diagnostic
+  watches them as a pair, and a pack
+  fading faster than its twin gets
+  named, because an uneven pair would
+  pull his stance crooked.
+  THE COUNT (class figures): each leg
+  pack in the 100-200 Wh class, so with
+  the factory 199 Wh he carries roughly
+  400-600 Wh class aboard — the hour
+  becomes two to three hours class at
+  his draw, spares doctrine unchanged.
+  THE TAX, STATED PLAIN: legs swing the
+  mass they carry. Hip and knee motors
+  spend more on every step, and the
+  diagnostic's joint watch earns its
+  keep here. The trade is the Captain's:
+  endurance and a steadier stand,
+  bought with swing weight.
+  WIRING: each leg pack feeds the bus
+  up its own leg through a guarded run,
+  cut-offs at both ends of each run —
+  a damaged leg seals its own power off
+  and he stands on the rest.
